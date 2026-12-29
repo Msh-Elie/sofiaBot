@@ -46,7 +46,10 @@ async def show_main_menu(user_id, bot):
     keyboard = [[InlineKeyboardButton("Me parler 💬", url="https://t.me/sofiavlaoff")]]
     await bot.send_message(
         chat_id=user_id,
-        text="Ici c'est mon espace privé: Mes vidéo privés, sextapes, une cam, ici 👇",
+        text=(
+            "Viens discuter avec moi pour découvrir mes vidéos privées et photos exclusives 🫢\n"
+            "Je fais meme des demandes perso 🤯"
+        ),
         reply_markup=InlineKeyboardMarkup(keyboard),
     )
     logging.info("Message principal envoyé à %s", user_id)
