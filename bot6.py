@@ -47,8 +47,10 @@ async def show_main_menu(user_id, bot):
     await bot.send_message(
         chat_id=user_id,
         text=(
-            "Viens discuter avec moi pour découvrir mes vidéos privées et photos exclusives 🫢\n"
-            "Je fais meme des demandes perso 🤯"
+            "Viens discuter avec moi pour découvrir mes vidéos privées et photos exclusives  (c'est PAYANT : Si t'es un gars capable d'assumer pour viser du concret... go😁)\n"
+            "Je fais même des demandes perso 🤯🙊\n\n"
+            "Come chat with me to check out my private videos and exclusive photos 🫢 (This costs money: If you're a guy who's willing to pay to get the real deal... go for it😁)\n"
+            "I even take custom requests 🤯🙊"
         ),
         reply_markup=InlineKeyboardMarkup(keyboard),
     )
